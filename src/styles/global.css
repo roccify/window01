@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Candal&family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #e8eaf0;
+  --blob-blue: #8090d0;
+  --blob-orange: #f0b870;
+  --blob-pink: #e8a0b0;
+  --btn-gold: #d4a060;
+  --btn-lavender: #c0a8d8;
+  --link: #7878c8;
+  --heading: #1a1a2a;
+  --body: #4a4a5a;
+  --footer-bg: #e2d8ec;
+  --feature-pink: #e8a0b0;
+  --feature-green: #90c878;
+  --feature-purple: #9090c8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--body);
+  font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Candal', sans-serif;
+  color: var(--heading);
+}
+
+h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  color: var(--heading);
+}
+
+/* Blob shapes */
+.blob-blue {
+  background: radial-gradient(circle at 40% 40%, #a0b4f0, #7878c8);
+}
+.blob-orange {
+  background: radial-gradient(circle at 50% 50%, #f8cc88, #e8a050);
+}
+.blob-pink {
+  background: radial-gradient(circle at 50% 50%, #f0b8c8, #d88098);
+}
+.blob-lavender {
+  background: radial-gradient(circle at 50% 50%, #d0c8f0, #a890d0);
+}
+.blob-green {
+  background: radial-gradient(circle at 50% 50%, #a8d890, #70b860);
+}
+
+/* Buttons */
+.btn-gold {
+  background-color: var(--btn-gold);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  transition: background-color 0.2s, transform 0.15s;
+  display: inline-block;
+}
+.btn-gold:hover {
+  background-color: #c09050;
+  transform: translateY(-1px);
+}
+
+.btn-lavender {
+  background-color: var(--btn-lavender);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  transition: background-color 0.2s, transform 0.15s;
+  display: inline-block;
+}
+.btn-lavender:hover {
+  background-color: #a890c8;
+  transform: translateY(-1px);
+}
+
+/* Circular image */
+.img-circle {
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
+/* Nav link */
+.nav-link {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.875rem;
+  color: var(--heading);
+  transition: color 0.2s;
+}
+.nav-link:hover {
+  color: var(--link);
+}
+
+/* Section heading */
+.section-heading {
+  font-family: 'Candal', sans-serif;
+  color: var(--heading);
+}
+
+/* Anchor offset for sticky nav */
+[id] {
+  scroll-margin-top: 80px;
+}

@@ -1,0 +1,168 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+---
+<MainLayout title="About CrystalClear Window Cleaning — Austin, TX" description="Learn about CrystalClear Window Cleaning, serving Austin and surrounding areas with professional streak-free window cleaning since 2016.">
+
+  <!-- HERO / BANNER - 2 col text layout like reference -->
+  <section class="bg-[#e8eaf0] pt-12 pb-16">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <h1 class="font-['Candal'] text-4xl lg:text-5xl text-[#1a1a2a] mb-8">About Us</h1>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <p class="font-['Open_Sans'] text-[#4a4a5a] text-sm leading-relaxed">
+          CrystalClear Window Cleaning provides professional window cleaning services for homes and businesses throughout the Austin area. Since 2016, we've focused on delivering streak-free glass, safe work practices, and reliable scheduling for both residential and commercial properties. Our team treats every property with care, working efficiently to minimize disruption while delivering consistent, high-quality results.
+        </p>
+        <p class="font-['Open_Sans'] text-[#4a4a5a] text-sm leading-relaxed">
+          We use modern tools and purified water systems to remove dirt, hard water stains, and buildup that regular cleaning can't address. Whether it's a single-family home, a storefront, or a multi-story building, we apply the same professional standards to every job. Our technicians follow OSHA safety guidelines and are fully insured and bonded, giving our clients confidence in both the quality of work and the safety of every project.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WIDE IMAGE -->
+  <section class="bg-[#e8eaf0] py-4">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="rounded-2xl overflow-hidden h-64 lg:h-80 relative">
+        <img src="/images/about02.jpg" alt="CrystalClear team at work" class="w-full h-full object-cover" />
+        <!-- Play button overlay (decorative, like reference) -->
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="w-14 h-14 rounded-full bg-white/80 flex items-center justify-center shadow-md">
+            <svg class="w-6 h-6 text-[#7878c8] ml-1" fill="currentColor" viewBox="0 0 24 24">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR STORY - split with circular images -->
+  <section class="bg-[#e8eaf0] py-16">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <!-- Circular images cluster -->
+        <div class="relative flex items-end gap-4 min-h-[280px]">
+          <div class="w-44 h-44 lg:w-52 lg:h-52 rounded-full overflow-hidden shadow-lg border-4 border-white/60 flex-shrink-0">
+            <img src="/images/about01.jpg" alt="CrystalClear technician" class="w-full h-full object-cover" />
+          </div>
+          <div class="flex flex-col gap-4 pb-4">
+            <div class="w-28 h-28 rounded-full overflow-hidden shadow-md border-4 border-white/50">
+              <img src="/images/about04.jpg" alt="Window cleaning detail" class="w-full h-full object-cover" />
+            </div>
+            <div class="w-20 h-20 rounded-full overflow-hidden shadow-md border-4 border-white/40">
+              <img src="/images/about03.jpg" alt="Professional equipment" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Story text -->
+        <div>
+          <h2 class="font-['Candal'] text-3xl lg:text-4xl text-[#1a1a2a] mb-4">Our Story</h2>
+          <p class="font-['Open_Sans'] text-[#4a4a5a] text-sm leading-relaxed mb-4">
+            CrystalClear Window Cleaning was founded in 2016 with a simple goal: provide reliable, professional window cleaning that homeowners and business owners can count on. Starting with residential homes in Austin, we expanded our services to include commercial properties, high-rise buildings, and specialty cleaning as our team and reputation grew.
+          </p>
+          <p class="font-['Open_Sans'] text-[#4a4a5a] text-sm leading-relaxed mb-4">
+            Every job we take on follows the same standards — proper equipment, trained technicians, safe practices, and a commitment to leaving every window spotless. We serve Austin, Round Rock, Cedar Park, Pflugerville, and nearby communities across Travis and Williamson counties.
+          </p>
+          <a href="/contact" class="inline-block font-['Poppins'] text-xs font-semibold text-[#7878c8] uppercase tracking-widest hover:text-[#5050a0] transition-colors">
+            Learn More →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO - service cards -->
+  <section class="bg-[#e8eaf0] py-16">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <h2 class="font-['Candal'] text-3xl lg:text-4xl text-[#1a1a2a] mb-12">What We Do</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Card 1 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full blob-pink flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">Residential Window Cleaning</h4>
+          <p class="font-['Open_Sans'] text-xs text-[#4a4a5a] leading-relaxed mb-4">Professional cleaning for home windows, leaving glass streak-free and bright.</p>
+          <a href="/services#residential-window-cleaning" class="font-['Poppins'] text-xs font-semibold text-[#7878c8] uppercase tracking-widest hover:text-[#5050a0]">Book Now</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full blob-lavender flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <rect x="2" y="3" width="20" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="16" y2="21"/>
+            </svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">Commercial Window Cleaning</h4>
+          <p class="font-['Open_Sans'] text-xs text-[#4a4a5a] leading-relaxed mb-4">Reliable service for offices, retail storefronts, and commercial buildings.</p>
+          <a href="/services#commercial-window-cleaning" class="font-['Poppins'] text-xs font-semibold text-[#7878c8] uppercase tracking-widest hover:text-[#5050a0]">Book Now</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="w-20 h-20 rounded-full blob-orange flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <rect x="4" y="2" width="16" height="20" rx="1"/><line x1="9" y1="2" x2="9" y2="22"/><line x1="15" y1="2" x2="15" y2="22"/>
+            </svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">High-Rise Window Cleaning</h4>
+          <p class="font-['Open_Sans'] text-xs text-[#4a4a5a] leading-relaxed mb-4">Safe and professional window cleaning for multi-story buildings and tall structures.</p>
+          <a href="/services#high-rise-window-cleaning" class="font-['Poppins'] text-xs font-semibold text-[#7878c8] uppercase tracking-widest hover:text-[#5050a0]">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-[#e8eaf0] py-20">
+    <div class="max-w-3xl mx-auto px-6 lg:px-8 text-center">
+      <h2 class="font-['Candal'] text-4xl text-[#1a1a2a] mb-12">Testimonials</h2>
+      <div id="about-testimonials-wrapper" class="relative overflow-hidden">
+        <div id="about-testimonials-track" class="flex transition-transform duration-500">
+          <div class="min-w-full px-4">
+            <blockquote class="font-['Candal'] text-xl lg:text-2xl text-[#1a1a2a] leading-relaxed mb-6">
+              " CrystalClear did an amazing job on our home. Every window was spotless and streak-free. Will definitely book again. "
+            </blockquote>
+            <p class="font-['Poppins'] text-sm text-[#7878c8] font-semibold">— Sarah M., Austin, TX ★★★★★</p>
+          </div>
+          <div class="min-w-full px-4">
+            <blockquote class="font-['Candal'] text-xl lg:text-2xl text-[#1a1a2a] leading-relaxed mb-6">
+              " They cleaned all the windows on our office building efficiently and professionally. Huge difference in natural light. "
+            </blockquote>
+            <p class="font-['Poppins'] text-sm text-[#7878c8] font-semibold">— James R., Round Rock, TX ★★★★★</p>
+          </div>
+          <div class="min-w-full px-4">
+            <blockquote class="font-['Candal'] text-xl lg:text-2xl text-[#1a1a2a] leading-relaxed mb-6">
+              " Great team, showed up on time, and left no mess behind. Our storefront looks brand new. "
+            </blockquote>
+            <p class="font-['Poppins'] text-sm text-[#7878c8] font-semibold">— Linda T., Cedar Park, TX ★★★★★</p>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center gap-2 mt-8">
+        <button class="about-dot w-3 h-3 rounded-full bg-[#7878c8]" data-index="0"></button>
+        <button class="about-dot w-3 h-3 rounded-full bg-[#c0c0d8]" data-index="1"></button>
+        <button class="about-dot w-3 h-3 rounded-full bg-[#c0c0d8]" data-index="2"></button>
+      </div>
+    </div>
+  </section>
+
+</MainLayout>
+
+<script>
+  const track = document.getElementById('about-testimonials-track') as HTMLElement;
+  const dots = document.querySelectorAll('.about-dot');
+  let current = 0;
+  function goTo(i: number) {
+    current = i;
+    if (track) track.style.transform = `translateX(-${i * 100}%)`;
+    dots.forEach((d, idx) => {
+      (d as HTMLElement).style.backgroundColor = idx === i ? '#7878c8' : '#c0c0d8';
+    });
+  }
+  dots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
+  setInterval(() => goTo((current + 1) % 3), 5500);
+</script>

@@ -1,0 +1,240 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+---
+<MainLayout title="CrystalClear Window Cleaning — Austin, TX" description="Professional streak-free window cleaning for homes and businesses in Austin, TX. Residential, commercial, and high-rise window cleaning services.">
+
+  <!-- HERO SECTION -->
+  <section class="relative bg-[#e8eaf0] overflow-hidden pt-12 pb-0 min-h-[480px]">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <!-- Left: text -->
+        <div class="pt-4 pb-12 z-10 relative">
+          <h1 class="font-['Candal'] text-4xl lg:text-5xl text-[#1a1a2a] leading-tight mb-4">
+            CrystalClear<br/>Window Cleaning
+          </h1>
+          <p class="font-['Open_Sans'] text-[#4a4a5a] text-base mb-6 max-w-sm">
+            Streak-free professional window cleaning for homes and businesses across Austin and surrounding areas.
+          </p>
+          <a href="/contact" class="btn-gold">Get a Free Estimate</a>
+        </div>
+
+        <!-- Right: blob with service icons + image -->
+        <div class="relative flex items-start justify-center min-h-[360px]">
+          <!-- Large white/light blob background -->
+          <div class="absolute top-0 right-0 w-80 h-80 lg:w-96 lg:h-96 rounded-full bg-white/60 blur-sm"></div>
+
+          <!-- Service icon blobs -->
+          <!-- Residential - top left of blob area -->
+          <div class="absolute top-4 left-4 flex flex-col items-center z-20">
+            <div class="w-14 h-14 rounded-full blob-blue flex items-center justify-center shadow-sm">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <span class="text-[10px] font-['Open_Sans'] text-[#4a4a5a] mt-1 text-center">Residential</span>
+          </div>
+
+          <!-- Commercial - top center -->
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 flex flex-col items-center z-20">
+            <div class="w-14 h-14 rounded-full blob-lavender flex items-center justify-center shadow-sm">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <rect x="2" y="3" width="20" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="16" y2="21"/>
+              </svg>
+            </div>
+            <span class="text-[10px] font-['Open_Sans'] text-[#4a4a5a] mt-1">Commercial</span>
+          </div>
+
+          <!-- High Rise - top right -->
+          <div class="absolute top-6 right-6 flex flex-col items-center z-20">
+            <div class="w-12 h-12 rounded-full blob-green flex items-center justify-center shadow-sm">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <rect x="4" y="2" width="16" height="20" rx="1"/><line x1="9" y1="2" x2="9" y2="22"/><line x1="15" y1="2" x2="15" y2="22"/>
+              </svg>
+            </div>
+            <span class="text-[10px] font-['Open_Sans'] text-[#4a4a5a] mt-1">High-Rise</span>
+          </div>
+
+          <!-- Screen Cleaning - bottom center -->
+          <div class="absolute bottom-24 left-1/2 -translate-x-1/2 flex flex-col items-center z-20">
+            <div class="w-13 h-13 rounded-full blob-orange flex items-center justify-center shadow-sm" style="width:52px;height:52px">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <span class="text-[10px] font-['Open_Sans'] text-[#4a4a5a] mt-1">Screens</span>
+          </div>
+
+          <!-- Hero image circular -->
+          <div class="absolute bottom-0 left-0 z-10 w-48 h-48 lg:w-56 lg:h-56 rounded-full overflow-hidden shadow-lg border-4 border-white/50">
+            <img src="/images/hero01.jpg" alt="Professional window cleaner at work" class="w-full h-full object-cover" />
+          </div>
+
+          <!-- Second decorative image -->
+          <div class="absolute bottom-8 right-0 z-10 w-32 h-32 lg:w-40 lg:h-40 rounded-full overflow-hidden shadow-md border-4 border-white/40">
+            <img src="/images/service03.jpg" alt="Window cleaning service" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL SERVICES BUTTON SECTION -->
+  <section class="bg-[#e8eaf0] py-8 text-center">
+    <a href="/services" class="btn-gold">All Services</a>
+  </section>
+
+  <!-- FEATURES / WHY CHOOSE US -->
+  <section class="bg-[#e8eaf0] py-16">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <!-- Experienced Staff -->
+        <div class="flex flex-col items-start">
+          <div class="w-12 h-12 rounded-full blob-pink flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">Experienced Staff</h4>
+          <p class="font-['Open_Sans'] text-sm text-[#4a4a5a] leading-relaxed">
+            Our trained technicians use professional-grade tools and purified water systems to deliver streak-free results on every job.
+          </p>
+        </div>
+
+        <!-- Fast Service -->
+        <div class="flex flex-col items-start">
+          <div class="w-12 h-12 rounded-full blob-green flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">Fast Service</h4>
+          <p class="font-['Open_Sans'] text-sm text-[#4a4a5a] leading-relaxed">
+            We work efficiently to minimize disruption to your home or business while delivering thorough, high-quality results every time.
+          </p>
+        </div>
+
+        <!-- License & Insured -->
+        <div class="flex flex-col items-start">
+          <div class="w-12 h-12 rounded-full blob-lavender flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">Licensed &amp; Insured</h4>
+          <p class="font-['Open_Sans'] text-sm text-[#4a4a5a] leading-relaxed">
+            CrystalClear is fully insured and bonded, with OSHA safety compliance and ladder safety training for every technician.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET AN INSTANT QUOTE SECTION -->
+  <section class="bg-[#e8eaf0] py-20 relative overflow-hidden">
+    <!-- Decorative blobs -->
+    <div class="absolute top-6 right-12 w-20 h-20 rounded-full blob-pink flex items-center justify-center z-10 shadow-sm">
+      <div class="text-center">
+        <svg class="w-8 h-8 text-white mx-auto" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <rect x="4" y="2" width="16" height="20" rx="1"/><line x1="9" y1="2" x2="9" y2="22"/><line x1="15" y1="2" x2="15" y2="22"/>
+        </svg>
+        <span class="text-[8px] text-white font-['Open_Sans'] uppercase tracking-wider block mt-0.5">Gutters</span>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center relative z-10">
+      <h2 class="font-['Candal'] text-4xl lg:text-5xl text-[#1a1a2a] mb-4">Get An Instant Quote</h2>
+      <p class="font-['Open_Sans'] text-[#4a4a5a] text-base max-w-lg mx-auto mb-8">
+        Ready for crystal-clear windows? Contact us today and we'll provide a free, no-obligation estimate for your home or business.
+      </p>
+      <a href="tel:+15128432197" class="btn-gold">Call: (512) 843-2197</a>
+    </div>
+
+    <!-- Large decorative blob elements -->
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-8 mt-12">
+      <div class="flex items-end gap-6 justify-start">
+        <!-- Big blue circle with window icon -->
+        <div class="w-48 h-48 lg:w-56 lg:h-56 rounded-full blob-blue flex flex-col items-center justify-center shadow-md flex-shrink-0">
+          <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <line x1="12" y1="3" x2="12" y2="21"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+          </svg>
+          <span class="text-white font-['Open_Sans'] text-xs tracking-[0.2em] uppercase mt-2">Windows</span>
+        </div>
+
+        <!-- Smaller orange blob -->
+        <div class="w-28 h-28 rounded-full blob-orange flex flex-col items-center justify-center shadow-md mb-0 self-end ml-8">
+          <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="2" y="3" width="20" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/>
+          </svg>
+          <span class="text-white font-['Open_Sans'] text-[9px] tracking-widest uppercase mt-1 text-center leading-tight">Power<br/>Washing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-[#e8eaf0] py-20">
+    <div class="max-w-3xl mx-auto px-6 lg:px-8 text-center">
+      <h2 class="font-['Candal'] text-4xl text-[#1a1a2a] mb-12">Testimonials</h2>
+
+      <!-- Testimonial slider (simple CSS-only) -->
+      <div id="testimonials-wrapper" class="relative overflow-hidden">
+        <div id="testimonials-track" class="flex transition-transform duration-500">
+
+          <div class="min-w-full px-4">
+            <blockquote class="font-['Candal'] text-xl lg:text-2xl text-[#1a1a2a] leading-relaxed mb-6">
+              " CrystalClear did an amazing job on our home. Every window was spotless and streak-free. Will definitely book again. "
+            </blockquote>
+            <p class="font-['Poppins'] text-sm text-[#7878c8] font-semibold">— Sarah M., Austin, TX ★★★★★</p>
+          </div>
+
+          <div class="min-w-full px-4">
+            <blockquote class="font-['Candal'] text-xl lg:text-2xl text-[#1a1a2a] leading-relaxed mb-6">
+              " They cleaned all the windows on our office building efficiently and professionally. Noticed a huge difference in natural light. "
+            </blockquote>
+            <p class="font-['Poppins'] text-sm text-[#7878c8] font-semibold">— James R., Round Rock, TX ★★★★★</p>
+          </div>
+
+          <div class="min-w-full px-4">
+            <blockquote class="font-['Candal'] text-xl lg:text-2xl text-[#1a1a2a] leading-relaxed mb-6">
+              " Great team, showed up on time, and left no mess behind. Our storefront looks brand new. Highly recommend. "
+            </blockquote>
+            <p class="font-['Poppins'] text-sm text-[#7878c8] font-semibold">— Linda T., Cedar Park, TX ★★★★★</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Dots -->
+      <div class="flex justify-center gap-2 mt-8">
+        <button class="testimonial-dot w-3 h-3 rounded-full bg-[#7878c8] transition-opacity" data-index="0"></button>
+        <button class="testimonial-dot w-3 h-3 rounded-full bg-[#c0c0d8] transition-opacity" data-index="1"></button>
+        <button class="testimonial-dot w-3 h-3 rounded-full bg-[#c0c0d8] transition-opacity" data-index="2"></button>
+      </div>
+    </div>
+  </section>
+
+</MainLayout>
+
+<script>
+  // Testimonial slider
+  const track = document.getElementById('testimonials-track') as HTMLElement;
+  const dots = document.querySelectorAll('.testimonial-dot');
+  let current = 0;
+
+  function goTo(index: number) {
+    current = index;
+    if (track) track.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((dot, i) => {
+      (dot as HTMLElement).style.backgroundColor = i === index ? '#7878c8' : '#c0c0d8';
+    });
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => goTo(i));
+  });
+
+  // Auto-advance
+  setInterval(() => goTo((current + 1) % 3), 5000);
+</script>

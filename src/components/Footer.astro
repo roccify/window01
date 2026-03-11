@@ -1,0 +1,98 @@
+---
+const currentYear = new Date().getFullYear();
+---
+<footer class="bg-gradient-to-br from-[#e2d8ec] to-[#d8d0e8] pt-12 pb-8">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-8">
+      <!-- Left: contact info -->
+      <div class="space-y-4">
+        <div>
+          <p class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-1">Phone</p>
+          <a href="tel:+15128432197" class="text-[#7878c8] font-['Open_Sans'] text-sm hover:underline">(512) 843-2197</a>
+        </div>
+        <div>
+          <p class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-1">Email</p>
+          <a href="mailto:info@crystalclearwindowsatx.com" class="text-[#7878c8] font-['Open_Sans'] text-sm hover:underline">info@crystalclearwindowsatx.com</a>
+        </div>
+        <div>
+          <p class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-1">Address</p>
+          <p class="text-[#4a4a5a] font-['Open_Sans'] text-sm">8200 N Mopac Expy Suite 120<br/>Austin, TX 78759</p>
+        </div>
+        <div>
+          <p class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-1">Hours</p>
+          <p class="text-[#4a4a5a] font-['Open_Sans'] text-sm">Mon–Sat: 8:00 AM – 5:00 PM<br/>Sunday: Closed</p>
+        </div>
+        <!-- Social links -->
+        <div class="flex gap-3 pt-2">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-8 h-8 rounded-full bg-[#7878c8] flex items-center justify-center hover:bg-[#6060b0] transition-colors">
+            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-8 h-8 rounded-full bg-[#7878c8] flex items-center justify-center hover:bg-[#6060b0] transition-colors">
+            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google" class="w-8 h-8 rounded-full bg-[#7878c8] flex items-center justify-center hover:bg-[#6060b0] transition-colors">
+            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M21.35 11.1H12v2.8h5.35C16.85 16 14.65 17.45 12 17.45c-3 0-5.45-2.45-5.45-5.45S9 6.55 12 6.55c1.45 0 2.75.55 3.75 1.45l2-2C16.2 4.4 14.2 3.55 12 3.55 7.45 3.55 3.55 7.45 3.55 12S7.45 20.45 12 20.45c4.9 0 8.15-3.45 8.15-8.3 0-.55-.05-1.05-.15-1.05h.35z"/></svg>
+          </a>
+          <a href="https://yelp.com" target="_blank" rel="noopener noreferrer" aria-label="Yelp" class="w-8 h-8 rounded-full bg-[#7878c8] flex items-center justify-center hover:bg-[#6060b0] transition-colors">
+            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: contact form -->
+      <div>
+        <form
+          action="https://formsubmit.co/roccify@gmail.com"
+          method="POST"
+          class="space-y-3"
+        >
+          <input type="hidden" name="_subject" value="New inquiry from CrystalClear website" />
+          <input type="hidden" name="_next" value="/thank-you" />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <div class="grid grid-cols-2 gap-3">
+            <input
+              type="text"
+              name="name"
+              placeholder="Name"
+              required
+              class="w-full px-4 py-2.5 text-sm bg-white/80 border border-transparent rounded-full font-['Open_Sans'] text-[#4a4a5a] placeholder-gray-400 focus:outline-none focus:border-[#7878c8]"
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="Email Address"
+              required
+              class="w-full px-4 py-2.5 text-sm bg-white/80 border border-transparent rounded-full font-['Open_Sans'] text-[#4a4a5a] placeholder-gray-400 focus:outline-none focus:border-[#7878c8]"
+            />
+          </div>
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Phone Number"
+            class="w-full px-4 py-2.5 text-sm bg-white/80 border border-transparent rounded-full font-['Open_Sans'] text-[#4a4a5a] placeholder-gray-400 focus:outline-none focus:border-[#7878c8]"
+          />
+          <textarea
+            name="message"
+            placeholder="Message"
+            rows="4"
+            class="w-full px-4 py-2.5 text-sm bg-white/80 border border-transparent rounded-2xl font-['Open_Sans'] text-[#4a4a5a] placeholder-gray-400 focus:outline-none focus:border-[#7878c8] resize-none"
+          ></textarea>
+          <div class="text-right">
+            <button type="submit" class="btn-lavender">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="border-t border-[#c8b8d8] pt-4 flex flex-col md:flex-row items-center justify-between gap-2">
+      <p class="text-xs text-[#6a6a7a] font-['Open_Sans']">
+        &copy; {currentYear} CrystalClear Window Cleaning. All rights reserved.
+      </p>
+      <p class="text-xs text-[#6a6a7a] font-['Open_Sans']">
+        Website by <a href="https://www.siteforgeonline.com" target="_blank" rel="noopener noreferrer" class="hover:text-[#7878c8] transition-colors">SiteForge</a>
+      </p>
+    </div>
+  </div>
+</footer>

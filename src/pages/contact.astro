@@ -1,0 +1,157 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+
+const faqs = [
+  {
+    q: "How long does a residential window cleaning take?",
+    a: "Most residential jobs are completed in 1 to 3 hours depending on the number of windows and the level of buildup. We'll give you a time estimate when you book."
+  },
+  {
+    q: "Do I need to be home during the cleaning?",
+    a: "For exterior-only cleaning, you don't need to be home. For interior cleaning, someone should be available to provide access to the property."
+  },
+  {
+    q: "How often should I have my windows cleaned?",
+    a: "For most homes, twice a year is a common schedule. Businesses with high-traffic storefronts may benefit from monthly or quarterly service."
+  },
+  {
+    q: "Do you clean windows on high-rise buildings?",
+    a: "Yes. Our technicians are trained and equipped for multi-story window cleaning using safe, industry-standard equipment and procedures."
+  },
+  {
+    q: "What if it rains right after my cleaning?",
+    a: "Light rain typically doesn't leave visible marks on freshly cleaned windows. If heavy weather is forecast, we can reschedule at no additional charge."
+  },
+  {
+    q: "How do I get a quote?",
+    a: "Call us at (512) 843-2197 or fill out the contact form on this page. We'll get back to you promptly with a free estimate."
+  },
+];
+
+const mapsUrl = "https://www.google.com/maps/search/?api=1&query=8200+N+Mopac+Expy+Suite+120+Austin+TX+78759";
+---
+<MainLayout title="Contact CrystalClear Window Cleaning — Austin, TX" description="Get a free quote for window cleaning in Austin, TX. Call (512) 843-2197 or fill out our contact form.">
+
+  <!-- PAGE HERO with phone bubble like reference -->
+  <section class="relative bg-[#e8eaf0] overflow-hidden pt-12 pb-16 min-h-[280px]">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <div class="pt-4 z-10 relative">
+          <h1 class="font-['Candal'] text-5xl lg:text-6xl text-[#1a1a2a] mb-4">Contact</h1>
+          <p class="font-['Open_Sans'] text-[#4a4a5a] text-base mb-6 max-w-sm">
+            Ready for crystal-clear windows? Get in touch for a free quote. We serve Austin and surrounding areas.
+          </p>
+          <a href="/contact#contact-form" class="btn-gold">Get a Free Estimate</a>
+        </div>
+
+        <!-- Phone bubble like reference -->
+        <div class="flex items-center justify-center md:justify-end pt-4">
+          <div class="relative">
+            <!-- Large blob circle -->
+            <div class="w-52 h-52 rounded-full bg-gradient-to-br from-[#a0b4f0] to-[#7878c8] flex flex-col items-center justify-center shadow-md">
+              <p class="font-['Open_Sans'] text-white text-xs tracking-[0.15em] uppercase mb-2">Phone</p>
+              <a href="tel:+15128432197" class="font-['Candal'] text-white text-xl text-center leading-tight hover:opacity-80 transition-opacity">
+                (512) 843-2197
+              </a>
+            </div>
+            <!-- Small white decorative circle behind -->
+            <div class="absolute -bottom-6 -left-6 w-32 h-32 rounded-full bg-white/40 -z-10"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="bg-[#e8eaf0] py-20">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <h2 class="font-['Candal'] text-4xl lg:text-5xl text-[#1a1a2a] text-center mb-12">FAQ</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-8">
+        {faqs.map(faq => (
+          <div>
+            <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">{faq.q}</h4>
+            <p class="font-['Open_Sans'] text-sm text-[#4a4a5a] leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP / GET DIRECTIONS -->
+  <section class="bg-[#e8eaf0] py-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="rounded-2xl overflow-hidden bg-[#d0d4e0] h-64 lg:h-80 flex items-center justify-center relative">
+        <!-- Map placeholder with directions link -->
+        <div class="text-center z-10">
+          <svg class="w-12 h-12 text-[#7878c8] mx-auto mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <p class="font-['Poppins'] text-sm font-semibold text-[#1a1a2a] mb-1">Professional window cleaning services across the Austin area</p>
+          <p class="font-['Open_Sans'] text-xs text-[#4a4a5a] mb-4">8200 N Mopac Expy Suite 120, Austin, TX 78759</p>
+          <a href={mapsUrl} target="_blank" rel="noopener noreferrer" class="btn-gold text-xs">
+            Get Directions
+          </a>
+        </div>
+        <!-- Decorative background pattern -->
+        <div class="absolute inset-0 opacity-10">
+          <div class="grid grid-cols-12 grid-rows-8 h-full w-full">
+            {Array.from({length: 96}).map(() => (
+              <div class="border border-[#7878c8]/20"></div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO + FORM (footer-style like reference) -->
+  <section id="contact-form" class="bg-gradient-to-br from-[#e2d8ec] to-[#d8d0e8] py-12 mt-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <!-- Left: contact info -->
+        <div class="space-y-4">
+          <div>
+            <p class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-1">Phone</p>
+            <a href="tel:+15128432197" class="text-[#7878c8] font-['Open_Sans'] text-sm hover:underline">(512) 843-2197</a>
+          </div>
+          <div>
+            <p class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-1">Email</p>
+            <a href="mailto:info@crystalclearwindowsatx.com" class="text-[#7878c8] font-['Open_Sans'] text-sm hover:underline">info@crystalclearwindowsatx.com</a>
+          </div>
+          <div>
+            <p class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-1">Address</p>
+            <p class="text-[#4a4a5a] font-['Open_Sans'] text-sm">8200 N Mopac Expy Suite 120<br/>Austin, TX 78759</p>
+          </div>
+          <div>
+            <p class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-1">Hours</p>
+            <p class="text-[#4a4a5a] font-['Open_Sans'] text-sm">Mon–Sat: 8:00 AM – 5:00 PM<br/>Sunday: Closed</p>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div>
+          <form
+            action="https://formsubmit.co/roccify@gmail.com"
+            method="POST"
+            class="space-y-3"
+          >
+            <input type="hidden" name="_subject" value="New inquiry — CrystalClear Contact Page" />
+            <input type="hidden" name="_next" value="/thank-you" />
+            <input type="hidden" name="_captcha" value="false" />
+            <div class="grid grid-cols-2 gap-3">
+              <input type="text" name="name" placeholder="Name" required class="w-full px-4 py-2.5 text-sm bg-white/80 rounded-full font-['Open_Sans'] text-[#4a4a5a] placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-[#7878c8] border border-transparent"/>
+              <input type="email" name="email" placeholder="Email Address" required class="w-full px-4 py-2.5 text-sm bg-white/80 rounded-full font-['Open_Sans'] text-[#4a4a5a] placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-[#7878c8] border border-transparent"/>
+            </div>
+            <input type="tel" name="phone" placeholder="Phone" class="w-full px-4 py-2.5 text-sm bg-white/80 rounded-full font-['Open_Sans'] text-[#4a4a5a] placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-[#7878c8] border border-transparent"/>
+            <textarea name="message" placeholder="Message" rows="4" class="w-full px-4 py-2.5 text-sm bg-white/80 rounded-2xl font-['Open_Sans'] text-[#4a4a5a] placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-[#7878c8] border border-transparent resize-none"></textarea>
+            <div class="text-right">
+              <button type="submit" class="btn-lavender">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</MainLayout>

@@ -1,0 +1,178 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+
+const services = [
+  {
+    id: "residential-window-cleaning",
+    name: "Residential Window Cleaning",
+    image: "/images/service01.jpg",
+    imageAlt: "Residential window cleaning service",
+    description: "Our residential window cleaning service removes dirt, dust, pollen, and water spots from both interior and exterior glass surfaces. Technicians use professional squeegee techniques and purified water systems to leave windows crystal clear without streaks or residue.",
+    benefits: ["Brighter natural light indoors", "Improved home appearance", "Professional streak-free results"],
+    flip: false,
+  },
+  {
+    id: "commercial-window-cleaning",
+    name: "Commercial Window Cleaning",
+    image: "/images/service02.jpg",
+    imageAlt: "Commercial window cleaning for offices and stores",
+    description: "Our commercial window cleaning service helps businesses maintain clean storefronts and office windows. The team works around business hours to minimize disruption and uses safe equipment to clean windows on multi-story buildings and retail properties.",
+    benefits: ["Better first impression for customers", "Clear and professional storefront appearance", "Flexible cleaning schedules"],
+    flip: true,
+  },
+  {
+    id: "high-rise-window-cleaning",
+    name: "High-Rise Window Cleaning",
+    image: "/images/service05.jpg",
+    imageAlt: "High-rise window cleaning on tall buildings",
+    description: "Our technicians are trained to safely clean windows on taller buildings using specialized equipment and safety systems. This service is designed for offices, apartment buildings, and commercial properties requiring elevated access and professional safety procedures.",
+    benefits: ["Safe professional cleaning", "Clear windows across all floors", "Maintained building appearance"],
+    flip: false,
+  },
+  {
+    id: "window-screen-cleaning",
+    name: "Window Screen Cleaning",
+    image: "/images/service04.jpg",
+    imageAlt: "Window screen cleaning and maintenance",
+    description: "Window screens often trap dust, pollen, and debris that reduce airflow and make windows look dirty. Our technicians remove screens, gently wash them with specialized tools, and reinstall them once they are clean and dry.",
+    benefits: ["Improved airflow indoors", "Cleaner window appearance", "Longer screen lifespan"],
+    flip: true,
+  },
+  {
+    id: "window-track-frame-cleaning",
+    name: "Window Track & Frame Cleaning",
+    image: "/images/service06.jpg",
+    imageAlt: "Window track and frame deep cleaning",
+    description: "Over time, window tracks collect dust, dirt, and debris that affect window operation and appearance. This service includes vacuuming, wiping, and cleaning window tracks and frames to restore smooth operation and cleanliness.",
+    benefits: ["Smoother window operation", "Cleaner window frames", "Reduced dust buildup indoors"],
+    flip: false,
+  },
+  {
+    id: "hard-water-stain-removal",
+    name: "Hard Water Stain Removal",
+    image: "/images/service03.jpg",
+    imageAlt: "Hard water stain removal from glass",
+    description: "Hard water and mineral deposits can permanently mark window glass if not treated properly. Our technicians use specialized cleaning solutions and polishing techniques to remove stubborn stains and restore clear glass surfaces.",
+    benefits: ["Clearer glass surfaces", "Improved window appearance", "Longer glass lifespan"],
+    flip: true,
+  },
+];
+---
+<MainLayout title="Window Cleaning Services — CrystalClear, Austin TX" description="Residential, commercial, high-rise, screen cleaning, track cleaning, and hard water stain removal in Austin, TX.">
+
+  <!-- PAGE HERO / BANNER -->
+  <section class="relative bg-[#e8eaf0] overflow-hidden pt-12 pb-16 min-h-[320px]">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <div class="pt-4 z-10 relative">
+          <h1 class="font-['Candal'] text-4xl lg:text-5xl text-[#1a1a2a] leading-tight mb-4">
+            Window<br/>Services
+          </h1>
+          <p class="font-['Open_Sans'] text-[#4a4a5a] text-base mb-6 max-w-sm">
+            Professional window cleaning solutions for homes and businesses throughout the Austin area.
+          </p>
+          <a href="/contact" class="btn-gold">Get a Free Estimate</a>
+        </div>
+
+        <!-- Service icon blobs decorative -->
+        <div class="relative flex items-start justify-center min-h-[280px]">
+          <div class="absolute top-0 right-0 w-64 h-64 rounded-full bg-white/50 blur-sm"></div>
+          <div class="absolute top-4 left-4 z-20 flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full blob-blue flex items-center justify-center shadow-sm">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+            </div>
+            <span class="text-[10px] font-['Open_Sans'] text-[#4a4a5a] mt-1">Residential</span>
+          </div>
+          <div class="absolute top-0 right-8 z-20 flex flex-col items-center">
+            <div class="w-12 h-12 rounded-full blob-pink flex items-center justify-center shadow-sm">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1"/></svg>
+            </div>
+            <span class="text-[10px] font-['Open_Sans'] text-[#4a4a5a] mt-1">High-Rise</span>
+          </div>
+          <div class="absolute bottom-20 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full blob-orange flex items-center justify-center shadow-sm">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/></svg>
+            </div>
+            <span class="text-[10px] font-['Open_Sans'] text-[#4a4a5a] mt-1">Commercial</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES ROW -->
+  <section class="bg-[#e8eaf0] py-14">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="flex flex-col items-start">
+          <div class="w-12 h-12 rounded-full blob-pink flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">Experienced Staff</h4>
+          <p class="font-['Open_Sans'] text-sm text-[#4a4a5a] leading-relaxed">Trained technicians using professional-grade tools and purified water systems for streak-free results.</p>
+        </div>
+        <div class="flex flex-col items-start">
+          <div class="w-12 h-12 rounded-full blob-green flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">Fast Service</h4>
+          <p class="font-['Open_Sans'] text-sm text-[#4a4a5a] leading-relaxed">Efficient work that minimizes disruption to your home or business while delivering thorough results.</p>
+        </div>
+        <div class="flex flex-col items-start">
+          <div class="w-12 h-12 rounded-full blob-lavender flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4 class="font-['Poppins'] font-semibold text-sm text-[#1a1a2a] mb-2">Licensed &amp; Insured</h4>
+          <p class="font-['Open_Sans'] text-sm text-[#4a4a5a] leading-relaxed">Fully insured and bonded with OSHA safety compliance and ladder safety training.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALTERNATING SERVICE SECTIONS -->
+  {services.map((service) => (
+    <section id={service.id} class={`py-16 ${service.flip ? 'bg-white/30' : 'bg-[#e8eaf0]'} relative overflow-hidden`}>
+      {service.flip && (
+        <div class="absolute bottom-0 left-0 w-full h-16 bg-[#e8eaf0] rounded-tl-[50%] rounded-tr-[50%] -z-0 opacity-30"></div>
+      )}
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        <div class={`grid grid-cols-1 md:grid-cols-2 gap-12 items-center ${service.flip ? 'md:flex-row-reverse' : ''}`}>
+
+          {/* Image side */}
+          <div class={service.flip ? 'md:order-2' : 'md:order-1'}>
+            <div class="w-64 h-64 lg:w-72 lg:h-72 rounded-full overflow-hidden shadow-lg mx-auto border-4 border-white/60">
+              <img src={service.image} alt={service.imageAlt} class="w-full h-full object-cover" />
+            </div>
+          </div>
+
+          {/* Text side */}
+          <div class={service.flip ? 'md:order-1' : 'md:order-2'}>
+            <h2 class="font-['Candal'] text-3xl lg:text-4xl text-[#1a1a2a] mb-4">{service.name}</h2>
+            <p class="font-['Open_Sans'] text-[#4a4a5a] text-sm leading-relaxed mb-4">{service.description}</p>
+            <ul class="space-y-1 mb-6">
+              {service.benefits.map(b => (
+                <li class="flex items-start gap-2 font-['Open_Sans'] text-sm text-[#4a4a5a]">
+                  <span class="text-[#7878c8] mt-0.5">•</span>
+                  {b}
+                </li>
+              ))}
+            </ul>
+            <a href="/contact" class="btn-gold">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <!-- GET IN TOUCH CTA -->
+  <section class="bg-[#e8eaf0] py-20 text-center">
+    <div class="max-w-xl mx-auto px-6">
+      <h2 class="font-['Candal'] text-4xl text-[#1a1a2a] mb-4">Get In Touch</h2>
+      <p class="font-['Open_Sans'] text-[#4a4a5a] text-sm mb-8">
+        Ready for crystal-clear windows? Reach out for a free quote. Serving Austin and surrounding areas.
+      </p>
+      <a href="/contact" class="btn-gold">Get a Free Estimate</a>
+    </div>
+  </section>
+
+</MainLayout>

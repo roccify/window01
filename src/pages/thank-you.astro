@@ -1,0 +1,23 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+---
+<MainLayout title="Thank You — CrystalClear Window Cleaning" description="Thank you for contacting CrystalClear Window Cleaning.">
+  <section class="bg-[#e8eaf0] min-h-[60vh] flex items-center justify-center py-20">
+    <div class="max-w-lg mx-auto px-6 text-center">
+      <!-- Check icon blob -->
+      <div class="w-24 h-24 rounded-full blob-green flex items-center justify-center mx-auto mb-8 shadow-md">
+        <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </div>
+      <h1 class="font-['Candal'] text-4xl text-[#1a1a2a] mb-4">Thank You!</h1>
+      <p class="font-['Open_Sans'] text-[#4a4a5a] text-base leading-relaxed mb-8">
+        Your message has been received. We'll get back to you shortly with a free estimate.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/" class="btn-gold">Back to Home</a>
+        <a href="tel:+15128432197" class="btn-lavender">Call Us Now</a>
+      </div>
+    </div>
+  </section>
+</MainLayout>
